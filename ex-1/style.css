@@ -168,3 +168,23 @@ h3 {
 }
 
 /* Start coding here */
+
+@media only screen and (max-width:640px) {
+  .topic {
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    margin-top: 0;
+  }
+
+  .row-1,
+  .row-2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+    align-content: center;
+    align-items: center;
+    width: 100vw;
+  }
+}
